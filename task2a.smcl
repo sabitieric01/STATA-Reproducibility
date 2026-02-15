@@ -1,0 +1,56 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\hp\Downloads\Code Review Exercise_Stata\Code Review Exercise_Stata\3.output\task2a.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}23 Jan 2026, 18:04:49
+
+{com}. 
+. 
+. 
+. use  "C:\Users\hp\Downloads\Code Review Exercise_Stata\Code Review Exercise_Stata\2.inter\FANSEP_plot_ha.dta", clear
+
+. 
+. 
+. 
+. tabstat hectares, by(plot) stat(count mean p50 sd min max)
+
+{txt}Summary for variables: hectares
+Group variable: plot (number roster variable)
+
+{ralign 6:plot} {...}
+{c |}         N      Mean       p50        SD       Min       Max
+{hline 7}{c +}{hline 60}
+{ralign 6:1} {...}
+{c |}{...}
+ {res}     1912  .1903698  .1530612  .1548477  .0510204  2.193877
+{txt}{ralign 6:2} {...}
+{c |}{...}
+ {res}     1611  .1451446  .1020408  .1084279  .0510204  .8163266
+{txt}{ralign 6:3} {...}
+{c |}{...}
+ {res}     1077  .1281306  .1020408  .0935217  .0510204  1.020408
+{txt}{ralign 6:4} {...}
+{c |}{...}
+ {res}      596  .1249235  .1020408  .0944259  .0510204  1.020408
+{txt}{ralign 6:fallow} {...}
+{c |}{...}
+ {res}      699 -.1434265  .1530612  9.664171 -255.2041   2.55102
+{txt}{ralign 6:rent} {...}
+{c |}{...}
+ {res}      230  .2147175  .1530612  .1935578         0  1.020408
+{txt}{hline 7}{c +}{hline 60}
+{ralign 6:Total} {...}
+{c |}{...}
+ {res}     6125   .123983  .1333333  3.266411 -255.2041   2.55102
+{txt}{hline 7}{c BT}{hline 60}
+
+{com}. 
+. log off
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\hp\Downloads\Code Review Exercise_Stata\Code Review Exercise_Stata\3.output\task2a.smcl
+  {txt}log type:  {res}smcl
+ {txt}paused on:  {res}23 Jan 2026, 18:04:49
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}
